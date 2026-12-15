@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#31285a"/><stop offset="0.55" stop-color="#a15f8e"/><stop offset="1" stop-color="#ffc6a8"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#493b62"/><stop offset="1" stop-color="#1e1b30"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="260" fill="url(#sky)"/>
+  <circle cx="580" cy="115" r="42" fill="#ffe3b0" opacity="0.82"/>
+  <circle cx="580" cy="115" r="70" fill="#ffcf91" opacity="0.14"/>
+  <rect y="200" width="800" height="60" fill="url(#ground)"/>
+  <path d="M250 200 Q400 170 550 200" fill="none" stroke="#8d789e" stroke-width="18" opacity="0.5"/>
+  <g fill="#241f36">
+    <rect x="70" y="150" width="12" height="70"/><circle cx="76" cy="138" r="34"/>
+    <rect x="160" y="165" width="10" height="55"/><circle cx="165" cy="155" r="28"/>
+    <rect x="690" y="150" width="12" height="70"/><circle cx="696" cy="138" r="34"/>
+    <rect x="600" y="168" width="10" height="52"/><circle cx="605" cy="157" r="27"/>
+  </g>
+  <g fill="#f7d5e7" opacity="0.18">
+    <circle cx="330" cy="70" r="20"/><circle cx="360" cy="85" r="14"/>
+  </g>
+  <text x="365" y="205" font-size="58" opacity="0.9">🎡</text>
+  <text x="95" y="95" font-size="40" opacity="0.7">✨</text>
+</svg>

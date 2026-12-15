@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a2647"/><stop offset="0.55" stop-color="#733f6c"/><stop offset="1" stop-color="#251f3c"/>
+    </linearGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c2144"/><stop offset="1" stop-color="#4d3c6e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="260" fill="url(#bg)"/>
+  <rect x="92" y="28" width="180" height="120" rx="8" fill="url(#win)" stroke="#c38bb5" stroke-width="3"/>
+  <line x1="182" y1="28" x2="182" y2="148" stroke="#c38bb5" stroke-width="2"/>
+  <line x1="92" y1="88" x2="272" y2="88" stroke="#c38bb5" stroke-width="2"/>
+  <circle cx="226" cy="58" r="15" fill="#ffe3ae" opacity="0.85"/>
+  <rect x="50" y="186" width="270" height="65" rx="18" fill="#2e2342"/>
+  <rect x="70" y="168" width="110" height="44" rx="16" fill="#ffb3cf" opacity="0.55"/>
+  <rect x="190" y="168" width="96" height="44" rx="16" fill="#8f78c9" opacity="0.6"/>
+  <circle cx="660" cy="110" r="56" fill="#ffcf91" opacity="0.12"/>
+  <text x="630" y="140" font-size="86">🛋️</text>
+  <text x="125" y="105" font-size="42">🌙</text>
+  <path d="M0 238 Q250 214 500 238 T800 232" fill="none" stroke="#ffb3cf" stroke-width="3" opacity="0.22"/>
+</svg>

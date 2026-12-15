@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Даша · мини-РП</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐈</text></svg>">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-head">
+      <div class="brand">
+        <div class="avatar avatar-lg">Д</div>
+        <div class="brand-text">
+          <div class="brand-name">Даша</div>
+          <div class="brand-sub">мини-РП · продолжение истории</div>
+        </div>
+      </div>
+      <button id="settingsBtn" class="icon-btn" title="Настройки">⚙</button>
+    </div>
+
+    <button id="modeCard" class="mode-card" title="Сменить режим">
+      <div class="mode-emoji" id="modeEmoji">💬</div>
+      <div class="mode-text">
+        <div class="mode-name" id="modeName">Переписка</div>
+        <div class="mode-desc" id="modeDesc">загрузка…</div>
+      </div>
+      <div class="mode-chevron">▾</div>
+    </button>
+
+    <div class="clock-card">
+      <div class="clock-label">Время мира</div>
+      <div class="clock-date" id="worldDate">—</div>
+      <div class="clock-time" id="worldClock">--:--</div>
+      <button id="skipTimeBtn" class="clock-skip" title="Промотать время мира вперёд">⏩ Промотать время</button>
+    </div>
+
+    <div class="scene-visual">
+      <img id="sceneVisualImg" class="scene-visual-img" src="/static/scene_texting.svg" alt="Визуал сцены">
+      <div class="scene-people">
+        <img class="scene-avatar dasha" src="/static/avatar_dasha.svg" alt="Даша">
+        <img class="scene-avatar tema" src="/static/avatar_tema.svg" alt="Тёма">
+      </div>
+    </div>
+
+    <section class="side-section">
+      <div class="section-head"><span>Сейчас происходит</span><span class="count-pill" id="actionsCount">0</span></div>
+      <div id="activeActions" class="active-actions"></div>
+    </section>
+
+    <section class="side-section">
+      <div class="section-head"><span>Звуки</span><span class="hint">🔊</span></div>
+      <div id="soundsPanel" class="sounds-grid"></div>
+    </section>
+
+    <section class="side-section">
+      <div class="section-head"><span>Характеристика Даши</span><span class="hint"><span id="dashaMoodEmoji">🐱</span> 0–100%</span></div>
+      <div class="stats-grid">
+        <div class="stat-col">
+          <div id="dashaStats" class="stat-list"></div>
+          <div class="wants-head">Хочет</div>
+          <div id="dashaWants" class="wants"></div>
+        </div>
+      </div>
+      <div id="statsNote" class="stats-note"></div>
+    </section>
+
+    <section class="side-section">
+      <div class="section-head"><span>Одежда</span><button id="clothingBtn" class="mini-link" title="Снять или надеть вещь">изменить</button></div>
+      <div id="clothingPanel" class="clothing-grid"></div>
+    </section>
+
+    <section class="side-section">
+      <div class="section-head"><span>Память</span></div>
+      <div id="sceneSummary" class="scene-summary"></div>
+      <div id="memories" class="memories"></div>
+    </section>
+
+    <div class="side-foot">18+ · по согласию · всё локально</div>
+  </aside>
+  <div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+  <main class="chat">
+    <header class="chat-head">
+      <button id="menuBtn" class="icon-btn menu-btn" title="Меню">☰</button>
+      <div class="chat-person">
+        <div class="avatar">Д</div>
+        <div>
+          <div class="chat-name">Даша</div>
+          <div class="chat-sub" id="chatSub">в сети</div>
+        </div>
+      </div>
+      <button id="intimacyBtn" class="icon-btn" title="Схема 18+">🔞</button>
+      <div class="chat-clock"><span id="headerDate"></span><strong id="headerClock"></strong></div>
+    </header>
+
+    <div id="messages" class="messages"></div>
+
+    <div id="typing" class="typing hidden">
+      <div class="avatar tiny">Д</div>
+      <div class="typing-bubble"><span></span><span></span><span></span></div>
+    </div>
+
+    <div class="composer">
+      <div id="quickActions" class="quick-actions"></div>
+      <div class="input-row">
+        <textarea id="input" rows="1" placeholder="Напиши Даше..." maxlength="4000"></textarea>
+        <button id="sendBtn" class="send-btn" title="Отправить">➤</button>
+      </div>
+      <div class="composer-hint">Enter — отправить · Shift+Enter — новая строка</div>
+    </div>
+  </main>
+</div>
+
+<div id="modalBackdrop" class="modal-backdrop hidden">
+  <div class="modal" role="dialog" aria-modal="true">
+    <div class="modal-head">
+      <div id="modalTitle"></div>
+      <button id="modalClose" class="icon-btn" title="Закрыть">✕</button>
+    </div>
+    <div id="modalBody" class="modal-body"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
